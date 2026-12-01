@@ -130,3 +130,6 @@ dmypy.json
 
 # macOS Finder files, in every folder
 **/.DS_Store
+
+# Planning documents
+*plan.md
