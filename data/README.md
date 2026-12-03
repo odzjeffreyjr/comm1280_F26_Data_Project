@@ -11,3 +11,5 @@ All files are from the [World Happiness Report data page](https://worldhappiness
 | `WHR21_Data_Mortality.xlsx` | COVID deaths per country in 2020 and how much people trust their institutions. |
 
 Not used: the `WHR22`–`WHR25` Figure 2.1 files, because the WHR26 file already includes their rankings, and `WHR20_Statistical_Appendix_02.xlsx`.
+
+`clean/` holds the tidy tables made by `data_analysis/01_cleaning.ipynb`. Use those instead of the raw files.
